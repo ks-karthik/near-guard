@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NearGuard</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --border: #e2e8f0;
+      --badge-bg: #e0f2fe;
+      --badge-text: #0369a1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b192c;
+        --card: #11223a;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --border: #1e3a5f;
+        --badge-bg: #0c3554;
+        --badge-text: #7dd3fc;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .summary-box {
+      background: var(--bg);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0 24px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    footer {
+      max-width: 780px;
+      margin: 20px auto 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% Offline &amp; Zero Data Collection</span>
+    <h1>Privacy Policy for NearGuard</h1>
+    <p class="meta">
+      Application: <strong>NearGuard</strong> (<code>com.kskarthik08.pocketwatch</code>)<br />
+      Developer Contact: <a href="mailto:kskarthik08@gmail.com">kskarthik08@gmail.com</a>
+    </p>
+
+    <div class="summary-box">
+      <strong>In plain English:</strong> NearGuard does not collect, store on servers, sell, or share any personal data. The app operates completely offline, does not request Android's <code>INTERNET</code> permission, requires no account or sign-in, contains no ads, and includes no third-party analytics or tracking SDKs.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>None.</strong> NearGuard does not collect, transmit, or share personal or device information with the developer or any third party. Because the app does not declare the Android <code>INTERNET</code> permission, it is technically incapable of sending data over the internet.
+    </p>
+
+    <h2>2. Permissions Used (Strictly On-Device)</h2>
+    <p>
+      NearGuard requests only the Android permissions required for Bluetooth proximity protection and anti-theft alarms. All processing occurs exclusively in real time on your device:
+    </p>
+    <ul>
+      <li>
+        <strong>Bluetooth / Nearby Devices (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>, and legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android 11 and lower):</strong>
+        Used strictly on-device to identify your paired Bluetooth accessories (such as earbuds or a smartwatch), monitor connection state, and measure live signal strength (RSSI) to estimate separation distance.
+      </li>
+      <li>
+        <strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> — Optional on Android 12+):</strong>
+        Required by Android on Android 11 and lower to perform Bluetooth scans, and requested optionally on Android 12+ <em>only</em> if you choose to set up <strong>Wi-Fi Safe Zones</strong> (Android requires Location access to read the currently connected Wi-Fi network's SSID and BSSID). NearGuard never tracks, logs, or shares your GPS coordinates or physical location.
+      </li>
+      <li>
+        <strong>Wi-Fi &amp; Network State (<code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>):</strong>
+        Used strictly on-device to detect when your phone connects to or disconnects from a user-saved Wi-Fi Safe Zone so alarms can pause and resume automatically.
+      </li>
+      <li>
+        <strong>Foreground Service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>), Notifications (<code>POST_NOTIFICATIONS</code>), Vibration (<code>VIBRATE</code>), Wake Lock (<code>WAKE_LOCK</code>), and Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong>
+        Used strictly on-device to maintain continuous background protection with a visible ongoing notification while Guard is armed, trigger audible and vibration anti-theft alerts, and restore armed guard status after a device reboot.
+      </li>
+      <li>
+        <strong>Custom Alert Audio Selection:</strong>
+        If you choose a custom alarm tone, NearGuard uses Android's built-in system file picker (Storage Access Framework) to access only the specific audio file you select. NearGuard does not request broad media or storage permissions.
+      </li>
+    </ul>
+
+    <h2>3. Local Storage, Retention &amp; Deletion</h2>
+    <p>
+      To make the app convenient to use, NearGuard saves your settings privately inside local on-device app storage:
+    </p>
+    <ul>
+      <li>Your selected guarded Bluetooth device address, distance threshold, and 1-meter calibration offset</li>
+      <li>User-configured Wi-Fi Safe Zones (SSID/BSSID), optional 4-digit Guard PIN protection settings, and optional custom alarm tone URI</li>
+      <li>A bounded local history of recent RSSI readings and proximity trigger events (viewable only by you in the offline Diagnostics screen)</li>
+    </ul>
+    <p>
+      This data never leaves your phone. You can clear diagnostic logs inside the app, delete saved Safe Zones or your Guard PIN at any time, or permanently remove all local data by clearing the app's storage in Android Settings or uninstalling NearGuard.
+    </p>
+
+    <h2>4. Third-Party Services &amp; Advertising</h2>
+    <p>
+      NearGuard contains <strong>no advertisements</strong>, does not use the Android Advertising ID, and does not integrate any third-party analytics, crash-reporting, cloud storage, or marketing SDKs.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      NearGuard is a device-security utility intended for general audiences and is not directed to children under 13. Because NearGuard operates entirely offline and collects no data from any user, we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+      If future updates change how NearGuard handles permissions or data, this Privacy Policy will be updated at this URL before those changes take effect.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions or concerns about this Privacy Policy, please contact the developer at
+      <a href="mailto:kskarthik08@gmail.com">kskarthik08@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer>
+    NearGuard &bull; Offline Bluetooth Proximity &amp; Anti-Theft Guard
+  </footer>
+</body>
+</html>
